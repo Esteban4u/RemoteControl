@@ -35,7 +35,7 @@ Originally created by Chris Tschantz (RemoteControl v1.6.5, 2012, VB.NET / .NET 
 ## Getting Started
 
 ### Option 1: Self-contained executable (recommended)
-Download the latest `RemoteControl.exe` from the [Releases](../../releases) page — no .NET installation needed on the target machine, just copy and run.
+Download the latest `RemoteControl.exe` from the [Releases](https://github.com/Esteban4u/RemoteControl/releases) page — no .NET installation needed on the target machine, just copy and run.
 
 ### Option 2: Build from source
 
