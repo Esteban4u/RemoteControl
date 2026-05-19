@@ -15,6 +15,10 @@ src/RemoteControl/Resources/screenhooks64.dll
 *.png
 *.txt
 
+# Allow docs assets
+!docs/
+!docs/*.png
+
 # Claude Code
 CLAUDE.md
 .claude/

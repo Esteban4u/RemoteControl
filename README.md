@@ -4,6 +4,8 @@ A Windows desktop application that provides **agent-less VNC remote control** of
 
 Originally created by Chris Tschantz (RemoteControl v1.6.5, 2012, VB.NET / .NET Framework 3.5). This is a complete ground-up rebuild targeting modern Windows.
 
+![Remote Control v2.0.0](docs/screenshot.png)
+
 ---
 
 ## Features
