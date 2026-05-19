@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>RemoteControl</RootNamespace>
+    <AssemblyName>RemoteControl</AssemblyName>
+    <AssemblyVersion>2.0.0.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
+    <Product>Remote Control</Product>
+    <Description>Remote VNC connection manager for Windows machines</Description>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    <PackageReference Include="System.DirectoryServices" Version="8.0.0" />
+    <PackageReference Include="System.Diagnostics.EventLog" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\tvnserver32.exe" Condition="Exists('Resources\tvnserver32.exe')" />
+    <EmbeddedResource Include="Resources\tvnserver64.exe" Condition="Exists('Resources\tvnserver64.exe')" />
+    <EmbeddedResource Include="Resources\screenhooks32.dll" Condition="Exists('Resources\screenhooks32.dll')" />
+    <EmbeddedResource Include="Resources\screenhooks64.dll" Condition="Exists('Resources\screenhooks64.dll')" />
+    <EmbeddedResource Include="Resources\tvnviewer.exe" Condition="Exists('Resources\tvnviewer.exe')" />
+  </ItemGroup>
+
+</Project>

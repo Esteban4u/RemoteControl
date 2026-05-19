@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+publish/
+
+# TightVNC binaries (obtain separately per Resources/README.md)
+src/RemoteControl/Resources/tvnserver32.exe
+src/RemoteControl/Resources/tvnserver64.exe
+src/RemoteControl/Resources/tvnviewer.exe
+src/RemoteControl/Resources/screenhooks32.dll
+src/RemoteControl/Resources/screenhooks64.dll
+
+# Root-level artifacts
+*.exe
+*.png
+*.txt
+
+# Claude Code
+CLAUDE.md
+.claude/
+
+# TightVNC installer MSIs and extracted binaries
+src/RemoteControl/Resources/extracted32/
+src/RemoteControl/Resources/extracted64/
+src/RemoteControl/Resources/*.msi
+
+# VS/Rider
+.vs/
+.idea/
+*.user
+*.suo
