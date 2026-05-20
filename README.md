@@ -34,6 +34,21 @@ Originally created by Chris Tschantz (RemoteControl v1.6.5, 2012, VB.NET / .NET 
 
 ---
 
+## Home / Workgroup Machines
+
+By default, Windows home machines block the admin share (C$) and WMI access that RemoteControl needs. Run `Prepare-RemoteMachine.ps1` **once on each target machine** to configure it:
+
+```powershell
+# Open PowerShell as Administrator, then:
+Set-ExecutionPolicy Bypass -Scope Process -Force && .\Prepare-RemoteMachine.ps1
+```
+
+The script enables OpenSSH Server, PowerShell Remoting, File & Printer Sharing, WMI, and Remote Registry, and lifts the UAC restriction that blocks admin share access for local accounts.
+
+**One additional requirement for workgroup machines:** the connecting machine must use an account with the same username and password as a local administrator account on the target machine.
+
+---
+
 ## Getting Started
 
 ### Option 1: Self-contained executable (recommended)
