@@ -8,6 +8,7 @@
     <AssemblyName>RemoteControl</AssemblyName>
     <AssemblyVersion>2.0.0.0</AssemblyVersion>
     <FileVersion>2.0.0.0</FileVersion>
+    <ApplicationIcon>Resources\app.ico</ApplicationIcon>
     <Product>Remote Control</Product>
     <Description>Remote VNC connection manager for Windows machines</Description>
     <Nullable>enable</Nullable>
