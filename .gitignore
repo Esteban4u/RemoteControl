@@ -20,7 +20,6 @@ src/RemoteControl/Resources/screenhooks64.dll
 !docs/*.png
 
 # Claude Code
-CLAUDE.md
 .claude/
 
 # TightVNC installer MSIs and extracted binaries
